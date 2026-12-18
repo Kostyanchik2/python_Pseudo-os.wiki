@@ -7,3 +7,5 @@ Alpha 0.0.5.1 - An update to 0.0.5, but it doesn't launch. Status: completely bu
 === Beta ===
 Beta 1.0 — This is the latest release of the middleware. The code has been completely rewritten and a notepad has been added.
 
+Beta 1.0.1 HotFix — This is a hotfix for version 1.0, it fixes notepad and adds a command for reading (read)
+
