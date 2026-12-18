@@ -1,0 +1,9 @@
+This is the story of all versions:
+== Alpha ==
+Alpha 0.0.5 - First public release of the PPO, Status - Outdated. 
+
+Alpha 0.0.5.1 - An update to 0.0.5, but it doesn't launch. Status: completely bugged.
+== Remastered ==
+=== Beta ===
+Beta 1.0 — This is the latest release of the middleware. The code has been completely rewritten and a notepad has been added.
+
